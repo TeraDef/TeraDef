@@ -6,6 +6,9 @@ labels: bug
 assignees: ''
 ---
 
+<!-- Security problem? Please DON'T file it here. Email security@teradef.com instead (see SECURITY.md).
+     Please don't paste passwords, phone numbers, emails or other personal details in this issue. -->
+
 ## Description
 
 A clear and concise description of what the bug is.

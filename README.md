@@ -1,147 +1,108 @@
-# TeraDef - Free AI-Powered Cybersecurity for Underserved Organizations
+# TeraDef: free cybersecurity help for everyone
 
-**Secure your organization from cyber threats with TeraDef's intelligent, accessible security platform.**
+**Got hacked, scammed or hit by ransomware, with no security team to call? TeraDef gives plain-language help, free.**
 
-→ [www.teradef.com](https://www.teradef.com)
+→ **[www.teradef.com](https://www.teradef.com)** · **[CyberTalk community](https://community.teradef.com/talk)** · **[Daily alerts on Telegram](https://t.me/teradef_alerts)**
 
----
+TeraDef is built for people, families, hospitals, NGOs, schools and small organizations, especially in the Global South, who face the same attacks as large companies but have no budget or security staff. Everything is free, with no ads.
 
-## What is TeraDef?
-
-TeraDef is a **free, AI-powered cybersecurity platform** designed for hospitals, NGOs, schools, and other organizations with limited security resources. We provide emergency incident response support, threat intelligence, digital safety guidance, and vulnerability management—all accessible to those who need it most.
-
-### Our Mission
-To democratize cybersecurity by providing cutting-edge threat protection to underserved communities and organizations globally, regardless of budget.
+> This repository holds TeraDef's public documentation, roadmap and issue tracker. The website's source code is kept in private repositories.
 
 ---
 
-## 🚀 Core Modules
+## What you can do on TeraDef
 
-| Module | Description | Target Users |
-|--------|-------------|--------------|
-| **⚡ Cyber First Aid** | Emergency incident response guidance | Organizations under attack |
-| **☁️ CyberWeather** | Weekly threat briefings by org type & region | All users |
-| **🛡️ ShieldHuman** | Digital safety for vulnerable groups | Journalists, activists, NGO workers |
-| **🔗 VulnBridge** | Anonymous vulnerability disclosure | Global South organizations |
+### When something has gone wrong
 
----
+| Tool | What it does |
+|---|---|
+| [**Cyber First Aid**](https://www.teradef.com/#first-aid) | Describe an attack (ransomware, phishing, data breach, defaced website) and get calm, step-by-step guidance for the first hours. |
+| [**Scam Checker**](https://www.teradef.com/scam-checker) | Paste a suspicious SMS, WhatsApp message, email or link for an instant red-flag scan and a clear verdict. |
+| [**Breach Check**](https://www.teradef.com/breach-check) | See whether your email appears in known data breaches, and what to do next. |
+| [**Ransomware Identifier**](https://www.teradef.com/ransomware-identifier) | Identify the ransomware from a file extension or ransom note and find out whether a free decryptor exists. |
+| [**Report Cybercrime**](https://www.teradef.com/report-cybercrime) | Official police, CERT and fraud hotlines for 36 countries. The first call can freeze stolen money. |
+| [**Hacked account recovery**](https://www.teradef.com/hacked-account-recovery) | Recover WhatsApp, Instagram, Facebook, TikTok and Discord accounts, step by step. |
 
-## ✨ Key Features
+### Staying ahead
 
-- 🌍 **Multilingual Support:** Full guides in English, Indonesian, Portuguese (Brazil); UI available in Spanish, French, Hindi, and Arabic
-- 🆓 **100% Free:** No account required, no hidden costs
-- 🤖 **AI-Powered:** Machine learning-driven threat detection
-- 🔒 **Privacy-First:** No data collection or tracking
-- 📱 **Mobile-Friendly:** Access from any device
-- 🕐 **24/7 Availability:** Always accessible
-- 🌐 **Global Support:** Community-driven resources
+| Tool | What it does |
+|---|---|
+| [**Threat Desk**](https://www.teradef.com/threat-desk) | Daily list of software vulnerabilities attackers are exploiting right now (from the CISA catalogue), with plain-language fix steps. |
+| [**Scam or Real? test**](https://www.teradef.com/scam-quiz) | A 2-minute quiz with realistic scam messages from around the world. Learn the warning signs and share your score. |
+| [**CyberWeather**](https://www.teradef.com/#cyberweather) | A weekly threat forecast for your type of organization and region. |
+| [**ShieldHuman**](https://www.teradef.com/#shieldhuman) | A personal digital-safety plan for journalists, activists, survivors and aid workers. |
+| [**VulnBridge**](https://www.teradef.com/#vulnbridge) | Guidance for reporting a security flaw you found, safely, including in countries where disclosure is legally risky. |
+| [**Cyber Hygiene Check**](https://www.teradef.com/cyber-hygiene-check) | 8 questions that show your biggest gaps, and how to fix them. |
+| [**Blog**](https://www.teradef.com/blog) | A weekly plain-language roundup of the threats that matter. |
 
----
+### Country guides
 
-## 🎯 Who Should Use TeraDef?
+Free guides in local languages for common scams and reporting: [India](https://www.teradef.com/cyber-crime-helpline-india), [Kenya](https://www.teradef.com/mpesa-scam-kenya), [Nigeria](https://www.teradef.com/report-cybercrime-nigeria), [South Africa](https://www.teradef.com/report-cybercrime-south-africa), [Pakistan](https://www.teradef.com/report-cybercrime-pakistan), [Bangladesh](https://www.teradef.com/bkash-scam-bangladesh), [Nepal](https://www.teradef.com/esewa-scam-nepal), [Indonesia](https://www.teradef.com/akun-diretas), [Philippines](https://www.teradef.com/gcash-scam), [Brazil](https://www.teradef.com/whatsapp-clonado), [Mexico](https://www.teradef.com/fraude-bancario-mexico) and [Canada](https://www.teradef.com/interac-etransfer-scam), plus guides for [hospitals hit by ransomware](https://www.teradef.com/hospital-ransomware-help) and [hacked organization email](https://www.teradef.com/email-hacked-organization).
 
-- Hospitals & healthcare providers
-- NGOs & non-profits
-- Schools & educational institutions
-- Small businesses with limited IT budgets
-- Government agencies in developing regions
-- Journalists & media organizations
-- Human rights groups
-- Community organizations
+### CyberTalk community
 
----
-
-## 🚀 Quick Start
-
-1. **Visit** [www.teradef.com](https://www.teradef.com)
-2. **Select your organization type** (hospital, NGO, school, etc.)
-3. **Choose your language** (6 options available)
-4. **Access resources immediately** (no signup required)
+[**CyberTalk**](https://community.teradef.com/talk) is TeraDef's free, anonymous community. Ask for help, warn others about scams and share what worked after an attack. You get a random name, phone numbers and passwords are hidden automatically before posting, and fake "account recovery" offers are held for review. Its interface is available in 10 languages. See [how it keeps you safe](https://community.teradef.com/transparency).
 
 ---
 
-## 📚 Documentation
+## Languages
 
-- [Getting Started Guide](docs/DEVELOPMENT.md)
-- [Contributing Guidelines](CONTRIBUTING.md)
-- [API Documentation](docs/API.md)
-- [Security Policy](SECURITY.md)
+- **teradef.com tools:** English, Español, Français, العربية, Português, हिन्दी
+- **CyberTalk:** English, Español, Français, العربية, Português, हिन्दी, Bahasa Indonesia, Kiswahili, বাংলা, اردو
+- **Country guides:** written in the local language where people search (for example Bahasa Indonesia and Brazilian Portuguese)
+
+## Privacy, in plain words
+
+- **No account needed** to use the tools on teradef.com. CyberTalk asks for an email only to post, and stores it as a scrambled fingerprint.
+- **No ads, no advertising trackers, no selling data.** Visits are counted with cookie-free, privacy-friendly counters (Cloudflare Web Analytics and Plausible).
+- **The AI tools** send your text to the AI provider to write the answer. TeraDef does not store it.
+- **Breach Check** sends your email to Have I Been Pwned over HTTPS and does not log it.
+
+Full details: [Privacy policy](https://www.teradef.com/privacy) · [CyberTalk transparency](https://community.teradef.com/transparency)
+
+## How it's built (high level)
+
+- A fast static website with a few serverless functions, hosted on Vercel.
+- AI guidance from Anthropic's Claude models, with instructions written to give safe, practical steps rather than technical jargon.
+- Public data sources: the [CISA Known Exploited Vulnerabilities catalogue](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), [FIRST EPSS](https://www.first.org/epss/) scores, [No More Ransom](https://www.nomoreransom.org/), [Have I Been Pwned](https://haveibeenpwned.com/), and official police, CERT and regulator websites for the hotline directory.
+
+Public feeds you can use: see [docs/FEEDS.md](docs/FEEDS.md).
+
+## Get alerts
+
+- **Telegram:** [t.me/teradef_alerts](https://t.me/teradef_alerts), one short alert when attackers start exploiting new flaws
+- **Facebook:** [facebook.com/teradef](https://www.facebook.com/teradef)
+- **X:** [@teradefglobal](https://x.com/teradefglobal)
+- **RSS:** [Threat Desk feed](https://www.teradef.com/threats/feed.xml) · [Blog feed](https://www.teradef.com/blog/feed.xml)
+
+---
+
+## Help TeraDef
+
+- **Found wrong information** (a hotline number that changed, an outdated step)? [Open an issue](https://github.com/TeraDef/TeraDef/issues/new/choose). Correct information saves people money.
+- **Speak a language we cover?** Help us check translations. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Share it** with someone who runs a clinic, school, NGO or small business.
+- **Support the running costs** on [Ko-fi](https://ko-fi.com/teradef).
+
+## Security
+
+Found a vulnerability in teradef.com or CyberTalk? Please **do not open a public issue**. Follow the [Security Policy](SECURITY.md) and email **security@teradef.com**.
+
+If you've been hacked or scammed (rather than finding a flaw in TeraDef), go to [www.teradef.com](https://www.teradef.com) or [CyberTalk](https://community.teradef.com/talk) for help.
+
+## More
+
+- [Roadmap](ROADMAP.md)
 - [FAQ](docs/FAQ.md)
-
----
-
-## 🛠️ For Developers
-
-Interested in contributing? Check out our:
-- [Developer Setup](docs/DEVELOPMENT.md)
-- [Architecture Overview](docs/ARCHITECTURE.md)
-- [Contributing Guide](CONTRIBUTING.md)
+- [Contributing](CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 
----
+## License
 
-## 📖 Module-Specific Documentation
+The documentation in this repository is released under the [MIT License](LICENSE).
 
-- [Cyber First Aid Documentation](docs/modules/cyber-first-aid.md)
-- [CyberWeather Documentation](docs/modules/cyberweather.md)
-- [ShieldHuman Documentation](docs/modules/shieldhuman.md)
-- [VulnBridge Documentation](docs/modules/vulnbridge.md)
+## Built by
 
----
+**[Chintan Tailor](https://github.com/chintanpage)**, SOC analyst, with the help of everyone who reports scams, corrects information and shares TeraDef.
 
-## 💡 How We're Different
-
-| Feature | TeraDef | Traditional Security |
-|---------|---------|---------------------|
-| Cost | Free | $$$$$ |
-| Accessibility | Global, multilingual | English-focused |
-| Target Audience | Underserved orgs | Large enterprises |
-| Setup Time | Minutes | Weeks/Months |
-| Support | Community | Paid SLAs |
-
----
-
-## 🤝 Community & Support
-
-- **Questions?** Check our [FAQ](docs/FAQ.md)
-- **Need help?** See [Support Channels](docs/SUPPORT.md)
-- **Report bugs?** Use [GitHub Issues](https://github.com/TeraDef/TeraDef/issues)
-- **Security concern?** See [Security Policy](SECURITY.md)
-
----
-
-## 📈 Project Status
-
-**Current Version:** 1.3
-**Status:** Active Development
-**Roadmap:** [View our roadmap](ROADMAP.md)
-
----
-
-## 📄 License
-
-TeraDef is licensed under the MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-## 👥 Built By
-
-**[Chintan Tailor](https://github.com/chintanpage)** - SOC Analyst & Cybersecurity Professional
-
----
-
-## 🙏 Acknowledgments
-
-Special thanks to all contributors, partners, and supporters who believe in democratizing cybersecurity. See [Acknowledgments](docs/ACKNOWLEDGMENTS.md) for the full list.
-
----
-
-## 🌟 Star Us!
-
-If TeraDef helps your organization, please ⭐ star this repository! It helps us reach more people.
-
----
-
-**Questions or suggestions?** Feel free to open an issue or contact us at security@teradef.com
-
-**Together, we make cybersecurity accessible to everyone. 🛡️**
+*Nobody should face a cyberattack alone.*
