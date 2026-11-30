@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability in TeraDef
+    url: https://github.com/TeraDef/TeraDef/blob/main/SECURITY.md
+    about: Please report security problems privately (security@teradef.com), never in a public issue.
+  - name: I've been hacked or scammed and need help
+    url: https://www.teradef.com
+    about: Use TeraDef's free tools, or ask the community on CyberTalk (community.teradef.com).

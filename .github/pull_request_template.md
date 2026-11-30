@@ -1,18 +1,14 @@
----
-name: Pull Request
-about: Suggest changes to the code
----
+## What this changes
 
-## Description
+Short summary of the change.
 
-Summary of your changes.
+## Why
 
-## Related Issues
-
-Closes #[issue number] if applicable.
+Related issue, or the problem this solves. Closes #
 
 ## Checklist
 
-- [ ] I have read the contribution guidelines.
-- [ ] I have tested my changes.
-- [ ] I have updated documentation if necessary.
+- [ ] I've read [CONTRIBUTING.md](../CONTRIBUTING.md)
+- [ ] Facts and phone numbers link to an official source
+- [ ] No personal data, secrets or credentials are included
+- [ ] This is not a security vulnerability report (those go to security@teradef.com, see SECURITY.md)
